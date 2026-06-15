@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background: rgb(90, 90, 160);
+}
+.pBox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 5px 0;
+     
+}  
+.cBox1{
+    width: 35%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.logo{
+    height: 75px;
+}
+.cBox2{
+    width: 75%;
+    height: 100%;
+}
+
+ul{
+    list-style: none;
+}
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+.menuContent{
+    color: aliceblue;
+    font-size: 20px;
+    padding: 0 10px;
+    text-decoration: none;
+    transition: 0.5s;
+}
+.menuContent:hover{
+    color: rgb(198, 160, 235);
+}
+.menu{
+    justify-content: center;
+    align-items: center;
+}
